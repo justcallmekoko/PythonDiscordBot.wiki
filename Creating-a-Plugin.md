@@ -38,14 +38,17 @@ from discord.ext.tasks import loop
 from requests import get
 
 class Template():
+	# To use the plugin, a user would type "!template"
 	name = '!template'
 
 	desc = 'This does nothing. Developer only'
 
+	# Since there are no arguments available, the syntax would only be the command itself
 	synt = '!template'
 
 	looping = False
 
+	# A user must be in the Discord role "Owner" to use this plugin
 	group = 'Owner'
 
 	admin = False
@@ -54,6 +57,7 @@ class Template():
 	
 	cat = 'admin'
 	
+	# This plugin will not be available to loop as a service
 	is_service = False
 
 	client = None
