@@ -1,1 +1,2 @@
 - [Home](home)
+- [Creating a Plugin](creating-a-plugin)
