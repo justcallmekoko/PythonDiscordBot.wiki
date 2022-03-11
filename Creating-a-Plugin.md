@@ -28,6 +28,8 @@ Plugins must contain the following data members and member functions
 | `async def stop(self, message):` | If the plugin is a service, this is called to stop it |
 
 ## Example of a basic plugin
+This assumes the filename of the plugin is `plugin_template.py`
+
 ```Python
 import os
 import json
