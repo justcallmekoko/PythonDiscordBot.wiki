@@ -1,2 +1,3 @@
 - [Home](home)
+- [Contribution Guide](contribution-guide)
 - [Creating a Plugin](creating-a-plugin)
