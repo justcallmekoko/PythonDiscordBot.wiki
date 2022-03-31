@@ -1,5 +1,5 @@
 # Contributing to the Python Discord Bot
-The guide will detail the steps necessary to develop, run, and test this bot locally as well as submit merge requests with your code changes.
+The guide will detail the steps necessary to develop, run, and test this bot locally as well as submit merge requests with your code changes. **Contributors will be responsible to resolving any merge conflicts created by their fork**
 
 ## Clone the repository
 If you are not a collaborator on the project, you will need to fork [this repo](https://github.com/justcallmekoko/PythonDiscordBot) and make local clone of your fork
