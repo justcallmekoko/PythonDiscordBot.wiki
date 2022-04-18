@@ -2,3 +2,4 @@
 - [Contribution Guide](contribution-guide)
 - [Creating a Plugin](creating-a-plugin)
 - [Plugins](plugins)
+  - [Template](template)
