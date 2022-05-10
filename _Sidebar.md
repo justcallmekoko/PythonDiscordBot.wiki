@@ -1,6 +1,8 @@
 - [Home](home)
 - [Contribution Guide](contribution-guide)
 - [Creating a Plugin](creating-a-plugin)
+  - [Base Plugin](base-plugin)
+  - [Service Plugin](service-plugin)
 - [Deployment](deployment)
   - [Manual Deployment](manual-deployment)
   - [Docker Deployment](docker-deployment)
