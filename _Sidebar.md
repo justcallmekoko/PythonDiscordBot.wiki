@@ -1,7 +1,7 @@
 - [Home](home)
 - [Contribution Guide](contribution-guide)
 - [Creating a Plugin](creating-a-plugin)
-- [Deployment](deployment)
+- Deployment
   - [Manual Deployment](manual-deployment)
   - [Docker Deployment](docker-deployment)
 - [Plugins](plugins)
