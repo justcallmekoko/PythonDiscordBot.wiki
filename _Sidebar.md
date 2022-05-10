@@ -4,7 +4,7 @@
 - Deployment
   - [Manual Deployment](manual-deployment)
   - [Docker Deployment](docker-deployment)
-- [Plugins](plugins)
+- Plugins
   - [Auto Role](auto-role)
   - [Butts](butts)
   - [Giveaway](giveaway)
