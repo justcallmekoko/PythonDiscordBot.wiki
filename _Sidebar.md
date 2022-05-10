@@ -1,10 +1,10 @@
 - [Home](home)
 - [Contribution Guide](contribution-guide)
 - [Creating a Plugin](creating-a-plugin)
-- Deployment
+- [Deployment](deployment)
   - [Manual Deployment](manual-deployment)
   - [Docker Deployment](docker-deployment)
-- Plugins
+- [Plugins](plugins)
   - [Auto Role](auto-role)
   - [Butts](butts)
   - [Giveaway](giveaway)
