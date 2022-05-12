@@ -1,5 +1,5 @@
 # Helm Deployment
-This documentation outlines the process for Helm setup and deployment of the Discord Bot using. This assumes you already have Helm and its dependencies installed since there are many different platforms and the installation process varies between them.
+This documentation outlines the process for Helm setup and deployment of the Discord Bot. This assumes you already have Helm and its dependencies installed since there are many different platforms and the installation process varies between them.
 
 ## Setup and Deployment
 Add the Helm repo  
