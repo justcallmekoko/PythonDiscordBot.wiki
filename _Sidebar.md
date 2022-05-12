@@ -5,7 +5,7 @@
   - [Service Plugin](service-plugin)
 - [Deployment](deployment)
   - [Manual Deployment](manual-deployment)
-  - [Docker Deployment](docker-deployment)
+  - [Helm Deployment](helm-deployment)
 - [Plugins](plugins)
   - [Auto Role](auto-role)
   - [Butts](butts)
