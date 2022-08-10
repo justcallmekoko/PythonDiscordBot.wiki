@@ -23,6 +23,7 @@
   - [Role Info](role-info)
   - [Sarcasm](sarcasm)
   - [Search And Destroy](search-and-destroy)
+  - [Search React](search-react)
   - [Server Info](server-info)
   - [Services](services)
   - [Set Status](set-status)
