@@ -3,6 +3,7 @@
 - [Creating a Plugin](creating-a-plugin)
   - [Base Plugin](base-plugin)
   - [Service Plugin](service-plugin)
+  - [Testing Plugin](testing-plugin)
 - [Deployment](deployment)
   - [Manual Deployment](manual-deployment)
   - [Helm Deployment](helm-deployment)
